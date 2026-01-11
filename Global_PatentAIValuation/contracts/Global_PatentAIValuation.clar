@@ -454,7 +454,6 @@
       (platform-fee (/ (* license-fee (var-get platform-fee-percentage)) u100))
       (owner-payment (- license-fee platform-fee))
     )
-    
     ;; Validate patent owner
     (asserts! (is-eq tx-sender (get owner patent)) err-unauthorized)
     (asserts! (get is-licensable patent) err-patent-not-active)
