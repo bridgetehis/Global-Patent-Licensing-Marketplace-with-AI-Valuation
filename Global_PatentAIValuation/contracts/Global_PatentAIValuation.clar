@@ -721,7 +721,6 @@
     (ok true)
   )
 )
-
 (define-public (submit-transfer-request
   (patent-id uint)
   (offer-amount uint)
