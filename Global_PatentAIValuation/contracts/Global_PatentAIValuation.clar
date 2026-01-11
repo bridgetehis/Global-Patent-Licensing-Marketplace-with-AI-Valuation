@@ -168,7 +168,6 @@
     reputation-score: uint
   }
 )
-
 ;; Technology Transfer Requests
 (define-map transfer-requests
   { patent-id: uint, requestor: principal }
