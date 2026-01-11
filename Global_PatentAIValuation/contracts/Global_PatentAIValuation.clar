@@ -782,7 +782,6 @@
     (ok true)
   )
 )
-
 (define-public (update-patent-status
   (patent-id uint)
   (new-status (string-ascii 32)))
