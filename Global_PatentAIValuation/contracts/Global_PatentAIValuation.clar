@@ -102,7 +102,6 @@
     terms-hash: (string-ascii 128)
   }
 )
-
 ;; Active Licenses per Patent
 (define-map patent-licenses
   { patent-id: uint, licensee: principal }
