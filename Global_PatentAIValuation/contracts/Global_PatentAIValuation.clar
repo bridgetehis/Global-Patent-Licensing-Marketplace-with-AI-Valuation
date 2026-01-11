@@ -513,7 +513,6 @@
         }
       )
     )
-    
     ;; Update owner portfolio
     (let
       (
